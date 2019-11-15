@@ -17,7 +17,7 @@
 |2|ユーザID|user_id|int|5|〇|-|-|-|foreign keyとして格納|
 |3|送信先の相手の名前|to_name|varchar|256|-|-|-|-|-|
 |4|送信日|send_date|date|10|〇|-|-|-|-|
-|5|送信先のメールアドレス|to_address|varchar|256|〇|-|-|-|DEFAULT CURRENT_TIMESTAMP|
+|5|送信先のメールアドレス|to_address|varchar|256|〇|-|-|-||
 |6|本文|message|text|65535|-|-|-|-|-|
 |7|添付ファイルの名前|file_name|varchar|256|-|-|-|-|-|
 |8|登録日|created_at|datetime|-|〇|-|-|-|-|
