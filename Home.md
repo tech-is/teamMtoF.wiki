@@ -22,6 +22,6 @@
 |6|本文|message|text|65535|-|-|-|-|-|
 |7|添付ファイルの名前|file_name|varchar|256|-|-|-|-|-|
 |8|登録日|created_at|datetime|-|〇|-|-|-|-|
-|9|論理削除フラグ|delete_flag|int|1|-|-|-|初期値は0とする|
+|9|論理削除フラグ|delete_flag|boolean|-|-|-|-|初期値はFALSE,削除されたらTRUEに切り替える|
 
 
