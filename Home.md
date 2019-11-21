@@ -8,7 +8,7 @@
 |2|ユーザのメールアドレス|email|varchar|256|〇|-|-|-|unique制約設ける|
 |3|パスワード|pass|varchar|256|〇|-|-|-|ハッシュ化されたパスワード|
 |4|登録日|created_at|datetime|-|〇|-|-|-|-|
-|5|論理削除フラグ|is_running|int|1|-|-|-|初期値は1,稼働中は1,休止中は0で管理|
+|5|論理削除フラグ|is_running|boolean|-|-|-|-|初期値はTRUE,稼働中はTRUE,休止中はFALSEで管理|
 
 ## future_mail テーブル（未来へ送信するメールの情報を格納）
 
