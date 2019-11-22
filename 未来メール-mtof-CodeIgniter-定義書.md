@@ -1,4 +1,4 @@
-#autoload.php 読み込むものまとめ
+# autoload.php 読み込むものまとめ
 
 $autoload['packages'] = array();
 
